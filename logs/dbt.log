@@ -1,0 +1,106 @@
+[0m16:59:10.934886 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021E46E7E270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021E495CBED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021E495CBB10>]}
+
+
+============================== 16:59:10.969105 | 884c0cdf-c924-4d6f-a5bc-c994ee9aac26 ==============================
+[0m16:59:10.969105 [info ] [MainThread]: Running with dbt=1.12.0
+[0m16:59:10.970929 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Tushar\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt init', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m16:59:27.159669 [debug] [MainThread]: Starter project path: C:\Users\Tushar\OneDrive\Desktop\real_time_e_commerce\.venv\Lib\site-packages\dbt\include\starter_project
+[0m16:59:27.214460 [info ] [MainThread]: Setting up your profile.
+[0m17:04:05.521690 [info ] [MainThread]: Profile ecommerce_dbt written to C:\Users\Tushar\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m17:04:05.525800 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m17:04:05.526621 [info ] [MainThread]: dbt version: 1.12.0
+[0m17:04:05.526951 [info ] [MainThread]: python version: 3.13.0
+[0m17:04:05.527293 [info ] [MainThread]: python path: C:\Users\Tushar\OneDrive\Desktop\real_time_e_commerce\.venv\Scripts\python.exe
+[0m17:04:05.527912 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m17:04:05.635312 [info ] [MainThread]: Using profiles dir at C:\Users\Tushar\.dbt
+[0m17:04:05.636113 [info ] [MainThread]: Using profiles.yml file at C:\Users\Tushar\.dbt\profiles.yml
+[0m17:04:05.637104 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Tushar\OneDrive\Desktop\real_time_e_commerce\ecommerce_dbt\dbt_project.yml
+[0m17:04:05.639131 [info ] [MainThread]: adapter type: postgres
+[0m17:04:05.639727 [info ] [MainThread]: adapter version: 1.11.0
+[0m17:04:05.758499 [info ] [MainThread]: Configuration:
+[0m17:04:05.758974 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m17:04:05.759379 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m17:04:05.759729 [info ] [MainThread]: Required dependencies:
+[0m17:04:05.760057 [debug] [MainThread]: Executing "git --help"
+[0m17:04:05.799493 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m17:04:05.799944 [debug] [MainThread]: STDERR: "b''"
+[0m17:04:05.800257 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m17:04:05.800664 [info ] [MainThread]: Connection:
+[0m17:04:05.800977 [info ] [MainThread]:   host: localhost
+[0m17:04:05.801220 [info ] [MainThread]:   port: 5433
+[0m17:04:05.801456 [info ] [MainThread]:   user: postgres
+[0m17:04:05.801682 [info ] [MainThread]:   database: e_commerce
+[0m17:04:05.801986 [info ] [MainThread]:   schema: public
+[0m17:04:05.802346 [info ] [MainThread]:   connect_timeout: 10
+[0m17:04:05.802959 [info ] [MainThread]:   role: None
+[0m17:04:05.803356 [info ] [MainThread]:   search_path: None
+[0m17:04:05.803687 [info ] [MainThread]:   keepalives_idle: 0
+[0m17:04:05.804066 [info ] [MainThread]:   sslmode: None
+[0m17:04:05.804359 [info ] [MainThread]:   sslcert: None
+[0m17:04:05.804626 [info ] [MainThread]:   sslkey: None
+[0m17:04:05.804913 [info ] [MainThread]:   sslrootcert: None
+[0m17:04:05.805240 [info ] [MainThread]:   application_name: dbt
+[0m17:04:05.805625 [info ] [MainThread]:   autocommit: False
+[0m17:04:05.806156 [info ] [MainThread]:   retries: 1
+[0m17:04:05.806712 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m17:04:06.033323 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m17:04:12.051552 [debug] [MainThread]: Using postgres connection "debug"
+[0m17:04:12.052264 [debug] [MainThread]: On debug: select 1 as id
+[0m17:04:12.053088 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m17:04:12.100174 [debug] [MainThread]: SQL status: SELECT 1 in 0.047 seconds
+[0m17:04:12.101806 [debug] [MainThread]: On debug: Close
+[0m17:04:12.102579 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m17:04:12.103574 [info ] [MainThread]: [32mAll checks passed![0m
+[0m17:04:12.104578 [info ] [MainThread]: Your new dbt project "ecommerce_dbt" was created!
+Initialized new project in C:\Users\Tushar\OneDrive\Desktop\real_time_e_commerce\ecommerce_dbt\ecommerce_dbt
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m17:04:12.106025 [debug] [MainThread]: Command `dbt init` succeeded at 17:04:12.105818 after 301.37 seconds
+[0m17:04:12.106466 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m17:04:12.106932 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021E49BDD350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021E49650710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021E497FF790>]}
+[0m17:04:12.107530 [debug] [MainThread]: Flushing usage events
+[0m17:04:13.531012 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:44:51.970692 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BE51B35A90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BE542D7D90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BE542D79D0>]}
+
+
+============================== 21:44:51.979651 | 32a9d869-cdc5-47c9-a1af-fd88a4c8aab2 ==============================
+[0m21:44:51.979651 [info ] [MainThread]: Running with dbt=1.12.0
+[0m21:44:51.981359 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Tushar\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt run', 'log_path': 'logs'}
+[0m21:44:51.982472 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\Tushar\OneDrive\Desktop\real_time_e_commerce\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m21:44:51.983862 [debug] [MainThread]: Command `dbt run` failed at 21:44:51.983701 after 0.37 seconds
+[0m21:44:51.984467 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BE542DEFD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BE5436C3B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BE54394050>]}
+[0m21:44:51.985083 [debug] [MainThread]: Flushing usage events
+[0m21:44:53.468438 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:24:04.322915 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000271CA7D5A90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000271CCF87D90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000271CCF879D0>]}
+
+
+============================== 22:24:04.331649 | 05942127-0f76-446b-b7ed-5919e53b049e ==============================
+[0m22:24:04.331649 [info ] [MainThread]: Running with dbt=1.12.0
+[0m22:24:04.333060 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Tushar\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt run', 'log_path': 'logs'}
+[0m22:24:04.334046 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\Tushar\OneDrive\Desktop\real_time_e_commerce\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m22:24:04.335176 [debug] [MainThread]: Command `dbt run` failed at 22:24:04.335017 after 0.26 seconds
+[0m22:24:04.335598 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000271CCF8EFD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000271CD01C3B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000271CD044050>]}
+[0m22:24:04.336008 [debug] [MainThread]: Flushing usage events
+[0m22:24:06.696153 [debug] [MainThread]: An error was encountered while trying to flush usage events
